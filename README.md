@@ -67,4 +67,4 @@ This project is intended only for authorized device analysis, digital forensics,
 
 ## 👨‍💻 Author
 
-**Raj**
+**Raj Kumar Sah**
