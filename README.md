@@ -1,7 +1,3 @@
-# osintdroid-ultimate
-Advanced Android Forensic &amp; Security Assessment Toolkit
-
-
 # 🔥 DROID-HUNTER / OSINTDROID ULTIMATE
 
 Advanced Android Forensic & Security Assessment Toolkit for Linux using ADB.
