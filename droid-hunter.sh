@@ -9,7 +9,7 @@
 # ============================================================
 # OSINTDROID ULTIMATE v5.1 — ULTIMATE EDITION (FIXED)
 # ============================================================
-# DEVELOPED BY: RAJ
+# DEVELOPED BY: Rahul
 # VERSION: 5.1-ULTIMATE
 # PURPOSE: Advanced Android Forensic & Security Assessment Tool
 # ============================================================
