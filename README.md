@@ -1,32 +1,36 @@
-# 🔥 DROID-HUNTER / OSINTDROID ULTIMATE
+# 📱 DROID-HUNTER / OSINTDROID
 
-Advanced Android Forensic & Security Assessment Toolkit for Linux using ADB.
+A **read-only Android forensic collection** toolkit for Linux, built on ADB.
 
-## 📸 Screenshot
-
-![Main Menu](ss.jpeg)
+It gathers device information and artifacts from an Android device **you own, or are explicitly authorized to examine**, with USB debugging enabled, and saves them to `~/osintdroid_output/`. It does **not** bypass screen locks, defeat FRP, or access devices you are not authorized to examine.
 
 ---
 
-## ✨ Features
+## ✨ What it collects
 
-- 📱 Device Information
-- 📶 WiFi Information
-- 📊 Dumpsys Collection
-- 🔑 Secret Codes Extraction
-- 📸 Screenshot Capture
-- 🧠 Memory Analysis
-- 📡 Network Information
-- 📍 Location Information
-- ☁️ Cloud Account Information
-- 📦 App Backup Support
-- 🛡️ Security Assessment
+Every module reads data over ADB and writes it to an output folder. None of them unlock, modify, or reset the device.
+
+- 📱 Device information (manufacturer, model, Android version, serial, battery)
+- 📶 Visible WiFi networks (scan results)
+- 📊 `dumpsys` collection (memory, packages, battery, location, telecom, …)
+- 🔑 Secret dialer codes exposed by installed apps
+- 📸 Screenshot capture
+- 🧠 Memory information
+- 📟 SIM / telephony information
+- 📍 Location information
+- ☁️ Account information (`dumpsys account`)
+- 📦 App backup (`adb backup`)
+- 🧩 Hardware information (SoC, kernel, storage, sensors, display, battery)
+- 🗂️ Full device data collection (read-only)
+- 🛡️ Security assessment — reports bootloader, SELinux, encryption and patch status with a posture score
+
+> Many of these return full data only on rooted or developer devices, and all of them require a device you control with debugging authorized. Nothing here removes a lock screen or circumvents a security control.
 
 ---
 
 ## 📦 Dependencies
 
-### Install ADB
+Install ADB:
 
 ```bash
 sudo apt update
@@ -52,16 +56,16 @@ chmod +x droid-hunter.sh
 
 ## 📱 Requirements
 
-- Kali Linux / Ubuntu
+- Linux (Kali / Ubuntu)
 - Android Debug Bridge (ADB)
-- USB Debugging Enabled
-- Authorized Android Device
+- USB debugging enabled on the target device
+- A device you **own** or have **explicit written permission** to examine
 
 ---
 
-## ⚠️ Disclaimer
+## ⚠️ Legal & authorized use only
 
-This project is intended only for authorized device analysis, digital forensics, and security assessment. Use it only on devices you own or have explicit permission to examine.
+This toolkit is for **authorized** digital forensics and security assessment only. Use it exclusively on devices you own or have explicit written permission to examine. Accessing a device without authorization may be illegal. The author assumes no liability for misuse.
 
 ---
 
