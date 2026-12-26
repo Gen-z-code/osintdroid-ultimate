@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" alt="Droid-Hunter logo" width="96">
+<img src="assets/logo.svg" alt="Droid-Hunter logo" width="160">
 
 # Droid-Hunter
 
